@@ -3694,6 +3694,10 @@ Do you want to delete it anyway?</source>
         <translation>确定</translation>
     </message>
     <message>
+        <source>&amp;OK</source>
+        <translation>确定(&amp;O)</translation>
+    </message>
+    <message>
         <source>Save</source>
         <translation>保存</translation>
     </message>
@@ -3723,7 +3727,7 @@ Do you want to delete it anyway?</source>
     </message>
     <message>
         <source>Abort</source>
-        <translation>中止</translation>
+        <translation>终止</translation>
     </message>
     <message>
         <source>Retry</source>
@@ -3759,7 +3763,7 @@ Do you want to delete it anyway?</source>
     </message>
     <message>
         <source>Restore Defaults</source>
-        <translation>恢复默认值</translation>
+        <translation>还原默认值</translation>
     </message>
 </context>
 <context>
@@ -7544,7 +7548,7 @@ Role of an accessible object</extracomment>
     </message>
     <message>
         <source>&amp;Redo</source>
-        <translation>重做(&amp;R)</translation>
+        <translation>恢复(&amp;R)</translation>
     </message>
     <message>
         <source>Cu&amp;t</source>
@@ -7556,7 +7560,7 @@ Role of an accessible object</extracomment>
     </message>
     <message>
         <source>Copy &amp;Link Location</source>
-        <translation>复制链接地址(&amp;L)</translation>
+        <translation>复制链接位置(&amp;L)</translation>
     </message>
     <message>
         <source>&amp;Paste</source>
@@ -7568,7 +7572,7 @@ Role of an accessible object</extracomment>
     </message>
     <message>
         <source>Select All</source>
-        <translation>全选</translation>
+        <translation>选择全部</translation>
     </message>
 </context>
 <context>
